@@ -1,0 +1,12 @@
+F:\SBMI\FBRService\bin\Debug\net5.0\FBRService.deps.json
+F:\SBMI\FBRService\bin\Debug\net5.0\FBRService.dll
+F:\SBMI\FBRService\bin\Debug\net5.0\FBRService.pdb
+F:\SBMI\FBRService\obj\Debug\net5.0\FBRService.csproj.AssemblyReference.cache
+F:\SBMI\FBRService\obj\Debug\net5.0\FBRService.GeneratedMSBuildEditorConfig.editorconfig
+F:\SBMI\FBRService\obj\Debug\net5.0\FBRService.AssemblyInfoInputs.cache
+F:\SBMI\FBRService\obj\Debug\net5.0\FBRService.AssemblyInfo.cs
+F:\SBMI\FBRService\obj\Debug\net5.0\FBRService.csproj.CoreCompileInputs.cache
+F:\SBMI\FBRService\obj\Debug\net5.0\FBRService.dll
+F:\SBMI\FBRService\obj\Debug\net5.0\refint\FBRService.dll
+F:\SBMI\FBRService\obj\Debug\net5.0\FBRService.pdb
+F:\SBMI\FBRService\obj\Debug\net5.0\ref\FBRService.dll
