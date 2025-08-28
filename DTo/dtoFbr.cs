@@ -6,7 +6,7 @@ using System;
 namespace FBR
 {
   public class dtoFbr
-  {
+  {////sdf
     public string? InvoiceNumber { get; set; }
     public Int64 POSID { get; set; }
     // By default  USIN0  or /1006SRO
